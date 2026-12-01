@@ -3,13 +3,14 @@
 @font-face{font-family:"Typing-renal";src:url("../assets/fonts/hcr-batang-b4f2246f6330.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-endocrine";src:url("../assets/fonts/hcr-batang-4f0921a6db99.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-cardiology";src:url("../assets/fonts/hcr-batang-46a2c224bedf.woff2") format("woff2");font-display:swap;font-weight:400;}
-@font-face{font-family:"Typing-respiratory";src:url("../assets/fonts/hcr-batang-3f81a2d622aa.woff2") format("woff2");font-display:swap;font-weight:400;}
+@font-face{font-family:"Typing-respiratory";src:url("../assets/fonts/hcr-batang-f9c67af88b3b.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-infectious";src:url("../assets/fonts/hcr-batang-7634b6263801.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-surgery-trauma";src:url("../assets/fonts/hcr-batang-8df4e632de06.woff2") format("woff2");font-display:swap;font-weight:400;}
-@font-face{font-family:"Typing-hematology";src:url("../assets/fonts/hcr-batang-bfef3f1189fb.woff2") format("woff2");font-display:swap;font-weight:400;}
+@font-face{font-family:"Typing-hematology";src:url("../assets/fonts/hcr-batang-a4ee527cf502.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-oncology";src:url("../assets/fonts/hcr-batang-ff41c25ada06.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-allergy";src:url("../assets/fonts/hcr-batang-40e1e7e8bfc7.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-rheumatology";src:url("../assets/fonts/hcr-batang-e61dda10474f.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-neonatology";src:url("../assets/fonts/hcr-batang-50a3effdc7b4.woff2") format("woff2");font-display:swap;font-weight:400;}
+@font-face{font-family:"Typing-pediatrics";src:url("../assets/fonts/hcr-batang-5d7c83841c39.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-obstetrics";src:url("../assets/fonts/hcr-batang.woff2") format("woff2");font-display:swap;font-weight:400;}
 @font-face{font-family:"Typing-gynecology";src:url("../assets/fonts/hcr-batang.woff2") format("woff2");font-display:swap;font-weight:400;}
